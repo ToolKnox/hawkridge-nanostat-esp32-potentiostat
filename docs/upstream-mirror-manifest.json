@@ -1,0 +1,834 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/PeterJBurke/Nanostat",
+ "commit": "da3e52d8c82da95579ceaed8b8f02be1973c5ff5",
+ "tree": "1fcdbb9d5cc10090cf50654ee1275f875f0931e2",
+ "commit_date": "2025-05-28T02:10:39Z",
+ "repos": [
+  {
+   "repo": "https://github.com/PeterJBurke/Nanostat",
+   "commit": "da3e52d8c82da95579ceaed8b8f02be1973c5ff5",
+   "tree": "1fcdbb9d5cc10090cf50654ee1275f875f0931e2",
+   "commit_date": "2025-05-28T02:10:39Z",
+   "subdir": ".",
+   "excluded_reason": null
+  }
+ ],
+ "files": [
+  {
+   "path": ".gitignore",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 94,
+   "git_blob_sha": "89cc49cbd652508924b868ea609fa8f6b758ec56",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "67cca8c6c85c4698d0b5592a07a40ef2c16e9270cbe2773c6798944272525125"
+  },
+  {
+   "path": ".vscode/extensions.json",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 274,
+   "git_blob_sha": "080e70d08b9811fa743afe5094658dba0ed6b7c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9e13635c45be00e116fddce6e2c47df9f0e54501d08f886aaf1aa926b4382a8d"
+  },
+  {
+   "path": ".vscode/settings.json",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 42,
+   "git_blob_sha": "691a8f68f405ccdc2ba08296bd21c804bbec2ff3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1bc3af449704c45bf064060653a8140ad24bbebe9ab824054c633b941232841a"
+  },
+  {
+   "path": "GerberFiles/3dmodel.png",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 269802,
+   "git_blob_sha": "aba721488b024241fcdf5aad27efc77e773b3bec",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0953775cc1d077a1dcf2698d9aa194e21e29861a5394449855bb96b262587f08"
+  },
+  {
+   "path": "GerberFiles/NanostatCartoon.png",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 2250952,
+   "git_blob_sha": "a3c024b0b3b143a959d24311906e8a9791c5e4f5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b35cb69edde69b0be021c7111049fa7b4f053dc121f81484aea135cb60540f57"
+  },
+  {
+   "path": "GerberFiles/NanostatPictures.png",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 5301337,
+   "git_blob_sha": "4ef4983413f9a1429ab8462d49b0880467587893",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "145f7ccc15e241f59e89b76ea8e37642757811f12a6bfcff4b970e3a96d3f458"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/1-PCB_1-PCB_ESP32StatRev3_5PCB.json",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 581446,
+   "git_blob_sha": "f85d73c52662ddc54d77700809bc9daeb9c1c2f3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "82387cc8cfc5e5306f4d5729906ae1a5f57800026637f25c81410a49d0d4abdf"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/1-Schematic_ESP32StatRev3_5_0.json",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 107549,
+   "git_blob_sha": "f48e9a6fc709a4a43e347a338159428d44efc365",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b50f25d1c507f5bff2fff205c5768031d34a05106116ed1d88e1878fe909eac3"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/BOM_1-PCB_ESP32StatRev3_5PCB_2022-08-24.csv",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 4444,
+   "git_blob_sha": "018ae35c487ab17264d4d8c9e10b3960bfb8a0ed",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4093c3f5eaf4ce75c9c49e429e102be067569c1dfc075c16c9b97a460e24c03b"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/Gerber_1-PCB_ESP32StatRev3_5PCB/Drill_PTH_Through.DRL",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 1773,
+   "git_blob_sha": "f1c3b292581b5d1341bfcdbfe125fea9b5f79b70",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d0943480c12a98c83bbfc35d2de5222616844fbfa55dd6dc7c2806adef182f68"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/Gerber_1-PCB_ESP32StatRev3_5PCB/Gerber_BoardOutlineLayer.GKO",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 855,
+   "git_blob_sha": "c23064993871d729a5b5ef7e660a93fae0fa7fce",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4be2d93647c05fcc168f17c8048a8a54e953a08dec6bafcacd772e624ba19884"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/Gerber_1-PCB_ESP32StatRev3_5PCB/Gerber_BottomLayer.GBL",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 43576,
+   "git_blob_sha": "67f1eb029f9ae393d4958421138c9f2bb4a1acef",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3f2344a4e9b493385bda0cda4da5f1d34c34b7700c6a7fa4875b2d0827877b44"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/Gerber_1-PCB_ESP32StatRev3_5PCB/Gerber_BottomSilkscreenLayer.GBO",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 19115,
+   "git_blob_sha": "94e2b45b6a714173ce273e575a90d0ee317ee859",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a9202544e3a1a5d18ca51216d096fad8188ade549734609118fb97d481db3f82"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/Gerber_1-PCB_ESP32StatRev3_5PCB/Gerber_BottomSolderMaskLayer.GBS",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 1227,
+   "git_blob_sha": "a4efcc2477de3fcf2a6d4e2303786faf2889b273",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e6d59ebda0f6656b2cc22c8b96e51ff05216b6182f8bc1b9ba80c062ff12eea6"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/Gerber_1-PCB_ESP32StatRev3_5PCB/Gerber_InnerLayer1.G1",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 47590,
+   "git_blob_sha": "a2ae21937ce2b90eabf2460cf76e784bda56c7f4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4ebd95302d6323c7b597012146bd5bfafa2d59451b5af8d656f2a60b93c2a862"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/Gerber_1-PCB_ESP32StatRev3_5PCB/Gerber_InnerLayer2.G2",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 53426,
+   "git_blob_sha": "1e6d42cabd3fad949479ccd66eb258fee922809a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c2c2dba2ca83d2ba296ba28d0d3e7c15b9ba023d13c46dc94ab7d1e1ce9f3653"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/Gerber_1-PCB_ESP32StatRev3_5PCB/Gerber_TopLayer.GTL",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 106031,
+   "git_blob_sha": "fb6c619c4741650fd110e5cfd9fafdfe45ec6d83",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "69bbd1b9ef562e23478d986e7cfa1bd775b75c2562b995900fccf63ed0626082"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/Gerber_1-PCB_ESP32StatRev3_5PCB/Gerber_TopPasteMaskLayer.GTP",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 5644,
+   "git_blob_sha": "de68a57e4666f43673126e2cdf3eb0c4fc09edc1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8d378ee365b479fcb8fb6337d9df308ece0f7abb4e8af0d3f85f15c721eb4ce8"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/Gerber_1-PCB_ESP32StatRev3_5PCB/Gerber_TopSilkscreenLayer.GTO",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 71025,
+   "git_blob_sha": "921b6e1e932c420f25cebccb0879f37a2b773ec8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b609b6505f3eb4c7187add01d5f82434bd7d44b5c65027454bdf58eec1d84159"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/Gerber_1-PCB_ESP32StatRev3_5PCB/Gerber_TopSolderMaskLayer.GTS",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 6876,
+   "git_blob_sha": "5ca4c1392b504e24bf5ac4d36eea2ebe45c5d6af",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ac126b6e806bbb652023f3f491bc689a6ba6055402f419db395f58aec9d04127"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/Gerber_1-PCB_ESP32StatRev3_5PCB/How-to-order-PCB.txt",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 79,
+   "git_blob_sha": "439b1861cb6b3b2cf295e65bc957ba9e5c76d149",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5f555be87030b31f2f796e99bc4cc9484ea7bf3bdff6dd6e0aba98b2412e6c9d"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/PickAndPlace_1-PCB_ESP32StatRev3_5PCB_2022-08-24.csv",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 8352,
+   "git_blob_sha": "7ef9425649cec00885d39afcdc670934b0e973b0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6435eec341a2c31ebabf16eca958f5b4ad18c76d6562a1eef63fc88784af44ff"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot0/README.txt",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 359,
+   "git_blob_sha": "75be7dcf641b423440ca386fce0a8cf7e84f031a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "09a7ee7b449fb4c1c4217fade8c4a5e9623643a8222fcd54fe33cb2ca09ed49f"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/1-PCB_1-PCB_ESP32StatRev3_5_1PCB.json",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 597246,
+   "git_blob_sha": "71af11eefbccecc04d0cdd057304a18581072bd9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8ecb82733fa71892c5a3060fb9ab88b062a6598415850d1118a1230beb8ff032"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/1-Schematic_ESP32StatRev3_5_1.json",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 106222,
+   "git_blob_sha": "6e592e4206ce6c597d23c8e69076c857f90e0eac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cfb1105b7705fa459c766b6463babe239a375e4c996b2332b2f4b413b6321126"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/BOM_1-PCB_ESP32StatRev3_5_1PCB_2022-08-24.csv",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 11064,
+   "git_blob_sha": "17454ac94e77f6a3b3493bfafe2453ae55486455",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0867c451fddae41f6185e68ab4f06c9bf77a4ff399fbaf82591ab63cdd2dec0e"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/ESP32StatRev3_5_1.pdf",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 296771,
+   "git_blob_sha": "781c70de151d72849540cfe0bae32ac99571e772",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9f59273b50848ae4b9d503c1b22ecfcb0c64c131cd05ce5f0e15a4242f4d8353"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/Drill_NPTH_Through.DRL",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 296,
+   "git_blob_sha": "c3bc589f06f93b592a71f7f3b2fcd1a75116642b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c54426889d82d2fc5836150672a2682d97f8686ac068b5206d652367f483ea4b"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/Drill_PTH_Through.DRL",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 1672,
+   "git_blob_sha": "06fc965368044c714d34539b00493257cad44dba",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "14947e5e94b2745edd70939abab7ee35b1c042ce03ee42ff31de52ec873f98a3"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/Gerber_BoardOutlineLayer.GKO",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 855,
+   "git_blob_sha": "23730437f21b252e8fc5f3f9e0d663038ea78695",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3a3041c8a7ad73cafc22188a2317f6f8f9bf04da62bb2e2c6e3efe18a19a17d"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/Gerber_BottomLayer.GBL",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 42335,
+   "git_blob_sha": "08d122c487a12c680c965aeeb6239e3e944a1561",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8c30ac9dbbeafb1e974668aa44e6b67dd1d19451c4116b0874964d7da0c2132f"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/Gerber_BottomSilkscreenLayer.GBO",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 19115,
+   "git_blob_sha": "6e4624454460f4ea37edbedc4c42fc409087b474",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "89fb7b8f5f90ac60da033b9d5fe34250f0e0647b090830103e53d03d76be1cd2"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/Gerber_BottomSolderMaskLayer.GBS",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 1145,
+   "git_blob_sha": "13be1962d424ec26f39bb68f23e923916f15f8f6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7165252b2f317109011f5cf0dfbd7592e033063aea5e1f9283a5966d6ec121ff"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/Gerber_InnerLayer1.G1",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 46389,
+   "git_blob_sha": "b88e2b220bdfcb1487fdc2063179e9efb3175153",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d48241b1f30c7078affa070bb7024d93a6bd8d3e9b0cb7b51e8ed4f96f8bf9cb"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/Gerber_InnerLayer2.G2",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 52774,
+   "git_blob_sha": "0613cc3b049e3a5b797b50afee7687d63191a87c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d165acaafb8980d34646194a76405919da5d91470d271673fc14f175f597278d"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/Gerber_TopLayer.GTL",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 106553,
+   "git_blob_sha": "084984efcb235e8a2b50da60b5e57d2195d0f60f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8253511dd4dd46228bfadb3ab0c1ddb86296b382e49fba442257d78b624f2829"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/Gerber_TopPasteMaskLayer.GTP",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 22412,
+   "git_blob_sha": "9e15d95ebb6e27346c8bcca89af514d668cabbf5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a865c1b136bfbf8992f4f6241de33de2acc4a60db4f16c09a21e5bbfbb0a9251"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/Gerber_TopSilkscreenLayer.GTO",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 71986,
+   "git_blob_sha": "a364a9c987929f5770e862ab22bf4583a1e8d554",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0c4c6de762dff073698b0149a46a3e7e0a7c2b397cbba2b0bc11b99d6beb4c8c"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/Gerber_TopSolderMaskLayer.GTS",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 6909,
+   "git_blob_sha": "770ade1c11c6473de3a0a80d4f00d2836c3730e3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9144fb1e1d667f848e3e4c284c1399c639c53efebf497c44659c1844a1a13b36"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/How-to-order-PCB.txt",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 79,
+   "git_blob_sha": "439b1861cb6b3b2cf295e65bc957ba9e5c76d149",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5f555be87030b31f2f796e99bc4cc9484ea7bf3bdff6dd6e0aba98b2412e6c9d"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Gerber_1-PCB_ESP32StatRev3_5_1PCB/test.txt",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 1,
+   "git_blob_sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/PickAndPlace_1-PCB_ESP32StatRev3_5_1PCB_2022-08-24.csv",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 8176,
+   "git_blob_sha": "ae0ab0d07dd11a89520a43cec2f9d4b78fbb77f2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3ac0ddba1c5ab755e6a1a9ee46c11b7d48a93e24d44513e0731e00ba9d447e6e"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/README.txt",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 359,
+   "git_blob_sha": "75be7dcf641b423440ca386fce0a8cf7e84f031a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "09a7ee7b449fb4c1c4217fade8c4a5e9623643a8222fcd54fe33cb2ca09ed49f"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot1/Screen Shot 2022-08-24 at 5.07.30 PM.png",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 462669,
+   "git_blob_sha": "11aca0e7ccd98faaed64affae19fb4626e222e0f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "554001476efb0d594fbd2c7093d7fbe006247774e1cfc8abbd089c39e6af4210"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot4/BOM_ESP32StatRev3_5_4_2024-11-27.csv",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 5364,
+   "git_blob_sha": "fcd154bf3ff40670c3fc037d04a67ea0d1744963",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f4ec5585c0c48a006d6924c1bb4a36aa555ee4f5be12b624120ca5948eb52bf0"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot4/Gerber_ESP32StatRev3_5_4_1-PCB_ESP32StatRev3_5_4_2024-11-27.zip",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 118203,
+   "git_blob_sha": "60115adb93a2f6e6371e9c5d2bd900dbf724aaf6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7473567da83c9ed9a861199d527f52f340369466070672de3eef888927d73427"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot4/PCB_1-PCB_ESP32StatRev3_5_4_2024-11-27.json",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 607471,
+   "git_blob_sha": "08a3008baf150943f30a6146b1347f29d335e93c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "945d8754987215a53f0fc6cbe3b996fec99d0b6ff1406a00f258d6d50ca0b012"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot4/PCB_1-PCB_ESP32StatRev3_5_4_2024-11-27.pdf",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 180966,
+   "git_blob_sha": "d3f66b80155b52d4cbad125f2c912effcdec38a8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6150f12a0bd1d811ff0d103b4388bf1f960b673ddd31c10d0caf8b31ef77424d"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot4/PickAndPlace_1-PCB_ESP32StatRev3_5_4_2024-11-27.csv",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 8118,
+   "git_blob_sha": "85adb8268d045bc7ef985e0f597c66875dc6648d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f0c2391f2a8cf98068ea3000752535c777069d525850243075cf1372c7e3cd79"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot4/SCH_ESP32StatRev3_5_4_2024-11-27.json",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 109832,
+   "git_blob_sha": "93c50fcac1759bc926a31f0f0d25df27e85fbd20",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dc99b0e4b0eec4db033660deff404457f4c653c15ee0488d24359f741b79d6ce"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot4/Schematic_ESP32StatRev3_5_4_2024-11-27.pdf",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 111636,
+   "git_blob_sha": "eaf59f6f82ae86ac00ddc9616a06d36f003a6b68",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e334373b744292aabbfe459fee5885d14c86d48e0db4517e9681b55ebecb08ec"
+  },
+  {
+   "path": "GerberFiles/Version3dot5dot4/readme.txt",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 46,
+   "git_blob_sha": "8b8ca1cdf0d362d103aa0757723fe52c5f2482d6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f305deefe5912dba61537a83c8567c0f924a10caf9bb0fb8f357114abe4b5b6e"
+  },
+  {
+   "path": "LICENSE",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 1068,
+   "git_blob_sha": "1c9433f13e8adc0a36bce1c6859a0c7aa92d3e32",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b113ba7321baa666e771972b819f2085a67572eea9d47720e8fde75b326f76fa"
+  },
+  {
+   "path": "README.md",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 9016,
+   "git_blob_sha": "b200440e7a2ebb64c773a5d63917ebf7e54d4fbb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d95752d524683ca5179ce529a04a3e9efdf6d852310a13d11e341061550f1f39"
+  },
+  {
+   "path": "case/nobattery/Case.stl",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 165884,
+   "git_blob_sha": "bc3e79c0e66a751088b43ce9728a0100f863df60",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0915216eb0fc1ae411b49a4012c5103ade7618b5ffd0739afd36a5310da6660e"
+  },
+  {
+   "path": "case/nobattery/Lid.stl",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 29684,
+   "git_blob_sha": "c051ca4ccf7c24d7fa0d1bd826af7ea54aacc27b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "534d28fb8dca048bc578be7724acb4d90eaf9915c19d07f97c1563e10ebad76f"
+  },
+  {
+   "path": "case/nobattery/NanoStatCaseNoLipoFinal v2.f3d",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 1664781,
+   "git_blob_sha": "8ba6bb27bf3358a15ace7d5ed70be20ed45ef05f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5d8ea81971cd39bafb30f1d97bc7c1fd35e04b13d2f89bdbd0a5754076d8d7f2"
+  },
+  {
+   "path": "case/nobattery/NanoStatCaseNoLipoFinal v2.png",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 47034,
+   "git_blob_sha": "0579c2d939f33b82719d4056b8e92d06bb7f2e2e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8c741398116702a368dc46e776a460b26072e9405b08283470db55f6a9082621"
+  },
+  {
+   "path": "case/nobattery/test.txt",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 7,
+   "git_blob_sha": "e0dd2de89e94465cc32f1e634591ea38b5c24979",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fdb20356f7d58ce63f572e99fc7b537a3f986f9bcfb5495c93e21466d2185696"
+  },
+  {
+   "path": "case/withbattery/Case.stl",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 173984,
+   "git_blob_sha": "b8db46f96e05327ff6df793e63c39d43c5600010",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4c9a83be8f89f0b10ef61d72408e2b67e89901167a23cee4e4db796b8bfe3443"
+  },
+  {
+   "path": "case/withbattery/Lid.stl",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 28384,
+   "git_blob_sha": "a5b845576e1386302c3ed5bf3d15c5ac81346010",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d72357e318ecc5777ff00b1075b2b86d86b3ef128ead7eb3ef943fe1a02bc4cc"
+  },
+  {
+   "path": "case/withbattery/NanoStatCaseWithLipo v147.f3d",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 1634860,
+   "git_blob_sha": "6908c49df45fe3029be250cf89cb6cd2228b245f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "990fd3390560bf7cc64698d5cf3dadaf27e580824f740b5a25d09342a752a17d"
+  },
+  {
+   "path": "case/withbattery/NanoStatCaseWithLipo v147.png",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 50326,
+   "git_blob_sha": "30185da7e3f4d267351f176edf545f2a07fcffa8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fa01adc040f352f64176c5befa06b8eea78ce8e4ad5c304a22b6411559ce1150"
+  },
+  {
+   "path": "case/withbattery/test2.txt",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 9,
+   "git_blob_sha": "f13588b91f5e9166eefb16d8f71dbd1227753596",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8a51c03f1ff77c2b8e76da512070c23c5e69813d5c61732b3025199e5f0c14d5"
+  },
+  {
+   "path": "data/CSS-Reset.css",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 1092,
+   "git_blob_sha": "af944401f75ea20515a02ddb3fb43d23ecb8c662",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ed555a279183c054222c873e78d92c40b512498e49359b6abfda36048f141988"
+  },
+  {
+   "path": "data/about.html",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 5051,
+   "git_blob_sha": "b5833f6bbb8a792c50f7997e5c2710ab000a86a4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e031e837553ff4286a89ce8686a4ad88ce40f26265ad1cb0087ab6166462d630"
+  },
+  {
+   "path": "data/button_handle_JS.js",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 4165,
+   "git_blob_sha": "56e7aeedd5f6d531f487558e48b639a467bdd865",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f4daa5f56c6b4bfd604ec45b4f7bc176c1144b55d394364d7a7df0424fb81df0"
+  },
+  {
+   "path": "data/download.html",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 4089,
+   "git_blob_sha": "94f48b49c2137de9bae7ccae037ebb758afdec2c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ea48938d82cce0e898488928de7adc1d2c8cfdfaca2929f4ba90b80dca7ea82c"
+  },
+  {
+   "path": "data/files.html",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 4630,
+   "git_blob_sha": "5dd2bc60da03c91b33fd25412aee2f14824a0560",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3bf3a837afabac172377261509c6faea80907e1e8d18ad675fc9195a98ee846d"
+  },
+  {
+   "path": "data/firmware.html",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 4762,
+   "git_blob_sha": "dea46aaf123b63ff1a47230bb153126b400b09c9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "acfcfa09c4be3610bd4a37ed3b5104282840c05c8029750999bd29a68128343c"
+  },
+  {
+   "path": "data/help.html",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 7928,
+   "git_blob_sha": "7c5fa8197e018e0eb08b62177ed7fc7477ea30f7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3b44d50786a95d1fbcfae2b6eb6d21012dd594ea45079352b5b34ba93c2d80f3"
+  },
+  {
+   "path": "data/index.html",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 5702,
+   "git_blob_sha": "393b56e09b07b9b301653a4565ab04bf2a5f577e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2ffa1629b7056febf1f842f2d8b13d0f937473f8b8a92f99267d8a1038f2f77b"
+  },
+  {
+   "path": "data/nanostatstyle.css",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 791,
+   "git_blob_sha": "e9456f7a1042d4ab7eaec49994e30adc840bb54c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9d09ed1ced821bcbee1a23ac814cb30a6b6e90932b42d37310c12b1daccb0d79"
+  },
+  {
+   "path": "data/panel.html",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 9755,
+   "git_blob_sha": "534342a35095e0fd0f4df21bae1426c63fc3918d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "849f4174534675bc8b4b75884b221f3f2c71fc124b2212e3b9acf8def66d155c"
+  },
+  {
+   "path": "data/reboot.html",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 4064,
+   "git_blob_sha": "96e2a123b0a866d47fe3fd0a1cc023df8914c9f1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cdfb91d3266931c8a189cd4e35f7a8650d6d7049f1c987a796023835998e35ae"
+  },
+  {
+   "path": "data/secrets.json",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 72,
+   "git_blob_sha": "e29a750b5b51010de7a8f4592dbf580de7e57f92",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cc209e8c3fc9351aa7eebbfb236ce9fef21fe591b40b304f820ed395f6e49300"
+  },
+  {
+   "path": "data/setup.html",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 24470,
+   "git_blob_sha": "bfcb3bb767aba429b6320e36ea8705f2a6a27403",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3d0a4417fdbec1c339cbb015d7b568d243afd8bbabfbe2a64501373d1fd8eba1"
+  },
+  {
+   "path": "data/template.html",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 4574,
+   "git_blob_sha": "b738dedee0249ba3a6edf3b2e51439db84b6171d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1eea46ea1513277dffd85a93128de24c745ad9bb6667991a5c3d9a4eabd0bf48"
+  },
+  {
+   "path": "data/websckt_ctl_pan_LMP91000.js",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 12835,
+   "git_blob_sha": "b5266a80212f86e09937144da8e9ad325fc598f5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a7e0fa4db390f47aacb487d3bf3d03f1c73e283b5700f64ceedfd38bae061926"
+  },
+  {
+   "path": "data/websocketcode.js",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 15274,
+   "git_blob_sha": "4503a5cd0f30fa44f403ee7d83f57b8876644a26",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7b4c278fe444f7247b04a26db50f64d07477bd4fe056da3ef1905e89c1372e25"
+  },
+  {
+   "path": "data/wifi.html",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 6655,
+   "git_blob_sha": "61c9c0751eab71ab7af380f3f3b16b40a6653349",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f4f2f6b190d63aaf5a9fd8346e30f9fda7b5258f0787e6265cf76d7bbb7df104"
+  },
+  {
+   "path": "data/wifi_index.html",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 4849,
+   "git_blob_sha": "6496489a6a743073d4e9d8b83b03a38b86594aac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c71dda40c671e45871ea08b73f224dba6a99e813a2c688dd07e1599120964e8c"
+  },
+  {
+   "path": "data/wifimanager.js",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 3662,
+   "git_blob_sha": "604926cad30527069195411076c0c814b059e10e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "72d4c1141cf77ec0040675091ff8ef7b59ec56dfa6da9052396ffc4044aa13e8"
+  },
+  {
+   "path": "data/workspace.code-workspace",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 938,
+   "git_blob_sha": "e9072968f1873ff50c608775e07af1105c68255c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7c58dec95012ebf7e4070ae0f69d9428e14404dd9cf8b1bde470a641310d69a4"
+  },
+  {
+   "path": "include/README",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 1386,
+   "git_blob_sha": "194dcd43252dcbeb2044ee38510415041a0e7b47",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "af0e186680b645fa539e1db9ec876c13bc54478bbd967c1a916bf486f15a11c4"
+  },
+  {
+   "path": "lib/README",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 1037,
+   "git_blob_sha": "6debab1e8b4c3faa0d06f4ff44bce343ce2cdcbf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5ccf01dc5777aa95fb4489f4bcbac3ab8d0372151d2c194c8bfc464e180c807f"
+  },
+  {
+   "path": "platformio.ini",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 656,
+   "git_blob_sha": "6847410d8a99e0132b73b4bcb0aa9a07d008c974",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f155cb59fe14006546ba6b351b34995daaa68f2c4a1170ec96ed6be1fb972a23"
+  },
+  {
+   "path": "src/main.cpp",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 159518,
+   "git_blob_sha": "5e2e0b97257a55eb9e5b28b7e3261357e28afca1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "554b8421255bd32bbc65aaefb5c6df5908dced5fdd2b6399b4a3e75dd8f76534"
+  },
+  {
+   "path": "src/wifi_credentials.h",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 59,
+   "git_blob_sha": "9f80e08901adc812dbea8ea485b37c3501ab6b82",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f63b1c1714aeef1a7dd517a8039f9891ba3a76dbbcdf0644f18e1adda5352642"
+  },
+  {
+   "path": "test/README",
+   "repo": "PeterJBurke/Nanostat",
+   "bytes": 504,
+   "git_blob_sha": "b94d0890faa00a63737892509a5ca77ad3bdc6c3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3af98ca82c146005cd0f351fe35f757c8ddbf50e0d5a511fbc71de0946d466ff"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": [],
+ "excluded_from_mirror": [],
+ "excluded_reason": null
+}
