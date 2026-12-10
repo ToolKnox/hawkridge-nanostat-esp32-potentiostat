@@ -94,6 +94,8 @@ Use only a cell with a built-in protection circuit, and print the battery versio
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-nanostat-esp32-potentiostat/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=nanostat-esp32-potentiostat)
 - [Bill of Material (PDF)](docs/NanoStat%20ESP32%20Wi-Fi%20Potentiostat%20with%20Printed%20Case%20-%20remix%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/NanoStat%20ESP32%20Wi-Fi%20Potentiostat%20with%20Printed%20Case%20-%20remix%20-%20Build%20Guide.pdf)
 
